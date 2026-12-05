@@ -90,7 +90,7 @@ Admin memiliki kemampuan pengguna biasa serta fitur tambahan untuk:
 
 ### Audio Playback
 - **just_audio** — Pengelolaan pemutaran audio.
-- **audio_service** — Dukungan pemutaran audio di latar belakang dan integrasi kontrol media.
+- **audio_service** — Dukungan pemutaran audio di latar belakang.
 
 ### Artificial Intelligence
 - **Groq API** — Layanan AI untuk chatbot Phonkify.
