@@ -80,7 +80,6 @@ Admin memiliki kemampuan pengguna biasa serta fitur tambahan untuk:
 ### Frontend
 - **Flutter** — Framework pengembangan aplikasi mobile.
 - **Dart** — Bahasa pemrograman utama.
-- **Material Design / Custom UI** — Komponen dan antarmuka aplikasi.
 
 ### Backend dan Database
 - **Supabase** — Backend utama aplikasi.
